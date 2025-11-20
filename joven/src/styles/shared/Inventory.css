@@ -1,0 +1,359 @@
+/* ================= GLOBAL CONTAINER ================= */
+.inventory-page-container {
+  padding: 2rem;
+  width: 100%;
+  box-sizing: border-box;
+  font-family: "Poppins", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #2c3e50;
+  background-color: #ffffff;
+  overflow-x: hidden;
+}
+
+/* ================= HEADER ================= */
+.inventory-page-title {
+  font-size: 1.9rem;
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+  color: #1e293b;
+}
+
+.inventory-page-subtitle {
+  font-size: 1rem;
+  color: #64748b;
+  margin-bottom: 1.8rem;
+}
+
+/* ================= CONTROLS ================= */
+.inventory-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.8rem;
+}
+
+.search-bar {
+  flex: 1;
+  min-width: 220px;
+  padding: 0.7rem 1rem;
+  font-size: 0.95rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.search-bar:focus {
+  border-color: #007bff;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.15);
+}
+
+.sort-select {
+  padding: 0.7rem 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  background-color: #fff;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.sort-select:hover {
+  border-color: #007bff;
+}
+
+.restock-btn {
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  padding: 0.7rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.restock-btn:hover {
+  background-color: #0056b3;
+  transform: translateY(-2px);
+}
+
+/* ================= INVENTORY TABLE ================= */
+.inventory-card {
+  background-color: #fff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  overflow-x: auto;
+}
+
+.inventory-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 800px;
+}
+
+.inventory-table thead {
+  background-color: #f1f5f9;
+}
+
+.inventory-table th,
+.inventory-table td {
+  padding: 1rem 1.2rem;
+  text-align: left;
+  font-size: 0.9rem;
+  border-bottom: 1px solid #e2e8f0;
+  white-space: nowrap;
+}
+
+.inventory-table th {
+  font-weight: 600;
+  color: #334155;
+}
+
+.inventory-table tbody tr:hover {
+  background-color: #f8fafc;
+  transition: background-color 0.2s ease;
+}
+
+.text-red {
+  color: #e11d48;
+  font-weight: 600;
+}
+
+.text-green {
+  color: #16a34a;
+  font-weight: 600;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-gray-500 {
+  color: #94a3b8;
+}
+
+/* ================= ACTION BUTTONS ================= */
+.actions-cell {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.btn-edit,
+.btn-contact {
+  display: inline-block;
+  padding: 0.5rem 1.1rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s ease;
+  text-align: center;
+}
+
+/* EDIT BUTTON */
+.btn-edit {
+  background-color: #10b981;
+  color: #fff;
+}
+
+.btn-edit:hover {
+  background-color: #059669;
+  transform: scale(1.05);
+}
+
+/* CONTACT SUPPLIER BUTTON */
+.btn-contact {
+  background-color: #f59e0b;
+  color: #fff;
+}
+
+.btn-contact:hover {
+  background-color: #d97706;
+  transform: scale(1.05);
+}
+
+/* ================= MODAL OVERLAY ================= */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: 9999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: fadeIn 0.3s ease;
+}
+
+/* ================= MODAL CONTENT ================= */
+.modal-content {
+  background-color: #fff;
+  padding: 2rem 2.5rem;
+  border-radius: 14px;
+  width: 95%;
+  max-width: 700px;
+  max-height: 85vh;
+  overflow-y: auto;
+  position: relative;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.3);
+  animation: fadeIn 0.3s ease;
+}
+
+/* ================= EDIT FORM ================= */
+.edit-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.edit-form label {
+  font-weight: 600;
+  color: #374151;
+}
+
+.edit-form input {
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+}
+
+.edit-form input:focus {
+  border-color: #007bff;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.15);
+}
+
+/* ================= MODAL BUTTONS ================= */
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  margin-top: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.btn-submit {
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  padding: 0.7rem 1.4rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-submit:hover {
+  background-color: #0056b3;
+}
+
+.btn-delete {
+  background-color: #e11d48;
+  color: #fff;
+  border: none;
+  padding: 0.7rem 1.4rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-delete:hover {
+  background-color: #9f1239;
+}
+
+/* ================= ANIMATIONS ================= */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1024px) {
+  .inventory-page-container {
+    padding: 1.5rem;
+  }
+
+  .inventory-table {
+    min-width: 700px;
+  }
+
+  .inventory-page-title {
+    font-size: 1.6rem;
+  }
+
+  .restock-btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .inventory-controls {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.8rem;
+  }
+
+  .inventory-card {
+    padding: 1rem;
+  }
+
+  .inventory-page-title {
+    font-size: 1.5rem;
+  }
+
+  .inventory-table {
+    min-width: 600px;
+  }
+
+  .modal-content {
+    width: 95%;
+    padding: 1.5rem;
+    max-height: 80vh;
+  }
+
+  .btn-edit,
+  .btn-contact {
+    font-size: 0.85rem;
+    padding: 0.4rem 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .inventory-page-container {
+    padding: 1rem;
+  }
+
+  .inventory-table {
+    min-width: 500px;
+  }
+
+  .btn-edit,
+  .btn-contact {
+    display: block;
+    width: 100%;
+    margin: 0.3rem 0;
+  }
+
+  .modal-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .btn-submit,
+  .btn-delete {
+    width: 100%;
+  }
+}

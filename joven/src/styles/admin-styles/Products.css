@@ -1,0 +1,440 @@
+/* ===================== GLOBAL ===================== */
+.products-page-container {
+  padding: 2rem;
+  background-color: #f4f6f9;
+  min-height: 100vh;
+  font-family: "Inter", "Segoe UI", Tahoma, sans-serif;
+  color: #2c3e50;
+}
+
+.products-page-title {
+  font-size: 1.9rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: #1e293b;
+  letter-spacing: -0.5px;
+}
+
+/* ===================== CONTROLS ===================== */
+.controls-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.8rem;
+  margin-bottom: 1.5rem;
+}
+
+.controls-bar input,
+.controls-bar button {
+  font-size: 0.95rem;
+}
+
+.search-input {
+  flex: 1;
+  max-width: 320px;
+  padding: 0.65rem 1rem;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  transition: all 0.2s ease;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.25);
+}
+
+/* ===================== BUTTONS ===================== */
+.controls-bar button {
+  border: none;
+  padding: 0.55rem 1.2rem;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  color: white;
+}
+
+.controls-bar button:hover {
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.btn-tires {
+  background-color: #2563eb;
+}
+.btn-tires:hover {
+  background-color: #1e40af;
+}
+
+.btn-mags {
+  background-color: #16a34a;
+}
+.btn-mags:hover {
+  background-color: #15803d;
+}
+
+.btn-add-tire {
+  background-color: #16a34a;
+}
+.btn-add-tire:hover {
+  background-color: #15803d;
+}
+
+.btn-add-mag {
+  background-color: #9333ea;
+}
+.btn-add-mag:hover {
+  background-color: #7e22ce;
+}
+
+.btn-reset {
+  background-color: #f59e0b;
+  color: #1e293b;
+}
+.btn-reset:hover {
+  background-color: #d97706;
+  color: #0f172a;
+}
+
+.btn-services {
+  background-color: #0ea5a4;
+}
+.btn-services:hover {
+  background-color: #0b9a97;
+}
+
+/* ===================== TABLE ===================== */
+.product-table-wrapper {
+  overflow-x: auto;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.product-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.product-table th,
+.product-table td {
+  padding: 0.85rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 0.9rem;
+}
+
+.product-table th {
+  background-color: #f1f5f9;
+  font-weight: 600;
+  color: #334155;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+}
+
+.product-table tr:hover td {
+  background-color: #f9fafb;
+}
+
+.product-table th:first-child,
+.product-table td:first-child {
+  width: 40px;
+  text-align: center;
+}
+
+/* ===================== ACTION BUTTONS ===================== */
+.product-table td button {
+  padding: 0.35rem 0.75rem;
+  margin-right: 0.4rem;
+  font-size: 0.8rem;
+  font-weight: 500;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.product-table td button:first-child {
+  background-color: #facc15;
+  color: #1e293b;
+}
+.product-table td button:first-child:hover {
+  background-color: #eab308;
+}
+
+.product-table td button:last-child {
+  background-color: #dc2626;
+  color: white;
+}
+.product-table td button:last-child:hover {
+  background-color: #b91c1c;
+}
+
+/* ===================== MODAL ===================== */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(30, 41, 59, 0.65);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  backdrop-filter: blur(2px);
+  z-index: 1000;
+}
+
+.form-modal-content {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 700px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.25s ease;
+}
+
+.form-modal-content h2 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  color: #1e293b;
+}
+
+/* ===================== FORM GRID & BOXES ===================== */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.form-box {
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 1rem 1.2rem;
+  background-color: #f9fafb;
+}
+
+.form-box-title {
+  font-weight: 600;
+  font-size: 1rem;
+  margin-bottom: 0.8rem;
+  color: #1e293b;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 0.3rem;
+}
+
+.tire-box {
+  border-color: #16a34a;
+}
+.mags-box {
+  border-color: #9333ea;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  font-size: 0.9rem;
+  transition: all 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.25);
+}
+
+.form-group textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+/* ===================== SUPPLIER SEARCH FIELD ===================== */
+.searchable-select {
+  position: relative;
+  width: 100%;
+}
+
+.searchable-select input {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  font-size: 0.9rem;
+  transition: all 0.2s ease;
+  background-color: #fff;
+}
+
+.searchable-select input:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.25);
+}
+
+.search-results {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  max-height: 180px;
+  overflow-y: auto;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  z-index: 50;
+}
+
+.search-results li {
+  padding: 0.6rem 0.8rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.search-results li:hover {
+  background-color: #f1f5f9;
+}
+
+/* ===================== MODAL ACTIONS ===================== */
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.8rem;
+  margin-top: 1rem;
+}
+
+.form-actions button {
+  padding: 0.55rem 1.2rem;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.form-actions button[type="submit"] {
+  background-color: #2563eb;
+  color: white;
+}
+.form-actions button[type="submit"]:hover {
+  background-color: #1e40af;
+}
+
+.form-actions button[type="button"] {
+  background-color: #94a3b8;
+  color: white;
+}
+.form-actions button[type="button"]:hover {
+  background-color: #64748b;
+}
+
+/* ===================== SERVICE-SPECIFIC STYLES ===================== */
+.product-table-wrapper h2 + p {
+  margin: 0;
+}
+
+.product-table.services-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.product-table.services-table th,
+.product-table.services-table td {
+  padding: 0.9rem 1rem;
+  border-bottom: 1px solid #e2e8f0;
+  vertical-align: middle;
+}
+
+.product-table.services-table td input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+  accent-color: #0ea5a4;
+  vertical-align: middle;
+}
+
+.product-table.services-table td button {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  margin: 0 3px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.product-table.services-table td button:nth-child(1) {
+  background-color: #10b981;
+  color: white;
+}
+.product-table.services-table td button:nth-child(1):hover {
+  background-color: #059669;
+}
+
+.product-table.services-table td button:nth-child(2) {
+  background-color: #f59e0b;
+  color: white;
+}
+.product-table.services-table td button:nth-child(2):hover {
+  background-color: #d97706;
+}
+
+.product-table.services-table td button:nth-child(3) {
+  background-color: #ef4444;
+  color: white;
+}
+.product-table.services-table td button:nth-child(3):hover {
+  background-color: #dc2626;
+}
+
+.form-modal-content .form-group label[for="active"],
+.form-modal-content .form-group input[type="checkbox"] {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.form-modal-content .form-group input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #0ea5a4;
+  cursor: pointer;
+}
+
+/* ===================== ANIMATIONS ===================== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===================== RESPONSIVE ===================== */
+@media (min-width: 768px) {
+  .form-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.2rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .form-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

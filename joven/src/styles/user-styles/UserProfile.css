@@ -1,0 +1,375 @@
+/* ============================
+   🌟 Global Styles
+============================ */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+.user-profile-page {
+  display: flex;
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f4f4f4;
+  color: #1e293b;
+  padding-top: 70px; /* navbar spacing consistency */
+}
+
+/* ============================
+   🧭 Sidebar Navigation
+============================ */
+.profile-sidebar {
+  width: 240px;
+  background-color: #ffffff;
+  color: #1e293b;
+  padding: 1.5rem 1rem;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  border-right: 1px solid #e2e8f0;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  transition: transform 0.3s ease;
+  z-index: 1000;
+}
+
+.profile-sidebar.collapsed {
+  transform: translateX(-100%);
+}
+
+.sidebar-toggle {
+  display: none;
+  background-color: #1e293b;
+  color: #fff;
+  border: none;
+  padding: 0.5rem 0.8rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.back-home {
+  display: block;
+  width: 100%;
+  background-color: #1e293b;
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  padding: 0.7rem 1rem;
+  margin-bottom: 1.5rem;
+  border: none;
+  border-radius: 8px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.back-home:hover {
+  background-color: #334155;
+  transform: translateY(-2px);
+}
+
+.profile-sidebar h2 {
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.profile-sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.profile-sidebar li {
+  margin: 0.5rem 0;
+  cursor: pointer;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  font-size: 0.9rem;
+  color: #1e293b;
+}
+
+.profile-sidebar li:hover,
+.profile-sidebar li.active {
+  background-color: #f39c12;
+  color: #ffffff;
+  transform: translateX(3px);
+}
+
+/* ============================
+   📄 Main Content
+============================ */
+.profile-content {
+  flex: 1;
+  padding: 2rem 2.5rem;
+  overflow-y: auto;
+}
+
+.profile-content h2 {
+  margin-bottom: 1.25rem;
+  color: #1e293b;
+  font-weight: 600;
+  font-size: 1.4rem;
+}
+
+/* ============================
+   👤 Profile Photo Section
+============================ */
+.profile-photo-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.profile-photo-section img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 0.8rem;
+  border: 3px solid #e2e8f0;
+  background-color: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.profile-photo-section img:hover {
+  transform: scale(1.05);
+}
+
+.profile-photo-section input[type="file"] {
+  font-size: 0.85rem;
+  margin-top: 0.4rem;
+}
+
+/* ============================
+   📝 Profile Details (View)
+============================ */
+.profile-details-view {
+  max-width: 550px;
+  background-color: #ffffff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+.profile-details-view p {
+  font-size: 0.95rem;
+  margin: 0.4rem 0;
+  color: #334155;
+}
+
+/* ============================
+   ✍️ Editable Form (Settings)
+============================ */
+.profile-form {
+  display: grid;
+  gap: 0.9rem;
+  max-width: 480px;
+  width: 100%;
+}
+
+.profile-form input {
+  padding: 0.8rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  background-color: #f9fafb;
+  transition: all 0.3s ease;
+}
+
+.profile-form input:focus {
+  outline: none;
+  border-color: #f39c12;
+  box-shadow: 0 0 5px rgba(243, 156, 18, 0.3);
+}
+
+.profile-form input:read-only {
+  background-color: #f4f4f4;
+  color: #6b7280;
+}
+
+.profile-form button {
+  background-color: #1e293b;
+  color: white;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.profile-form button:hover {
+  background-color: #f39c12;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(243, 156, 18, 0.3);
+}
+
+/* ============================
+   🔐 Password Update
+============================ */
+.password-update {
+  margin-top: 2rem;
+  max-width: 480px;
+  display: grid;
+  gap: 0.9rem;
+}
+
+.password-update h3 {
+  font-size: 1rem;
+  color: #1e293b;
+  font-weight: 600;
+}
+
+.password-update input {
+  padding: 0.8rem;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+  font-size: 0.9rem;
+  background-color: #f9fafb;
+}
+
+.password-update button {
+  background-color: #1e293b;
+  color: white;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.password-update button:hover {
+  background-color: #f39c12;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(243, 156, 18, 0.3);
+}
+
+/* ============================
+   📅 Reservations Tab
+============================ */
+.orders-list {
+  display: grid;
+  gap: 1rem;
+  max-width: 750px;
+  margin-top: 1.5rem;
+}
+
+.order-card {
+  background-color: #ffffff;
+  padding: 1.3rem;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.order-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.05);
+}
+
+.order-card p {
+  margin: 0.4rem 0;
+  font-size: 0.9rem;
+  color: #334155;
+}
+
+/* ============================
+   🧾 Buttons (Receipt / Payment)
+============================ */
+.receipt-button,
+.payment-button {
+  margin-top: 1rem;
+  background-color: #1e293b;
+  color: white;
+  padding: 0.65rem 1rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 160px;
+  text-align: center;
+}
+
+.receipt-button:hover,
+.payment-button:hover {
+  background-color: #f39c12;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(243, 156, 18, 0.3);
+}
+
+/* ============================
+   📱 Responsive
+============================ */
+@media (max-width: 900px) {
+  .user-profile-page {
+    flex-direction: column;
+  }
+
+  .profile-sidebar {
+    width: 100%;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: 0.8rem 1rem;
+    height: auto;
+    border-right: none;
+    border-bottom: 1px solid #e2e8f0;
+    transform: translateX(-100%);
+  }
+
+  .sidebar-toggle {
+    display: block;
+    margin-bottom: 0.5rem;
+  }
+
+  .profile-sidebar.show {
+    transform: translateX(0);
+  }
+
+  .profile-sidebar ul {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    flex-wrap: wrap;
+  }
+
+  .profile-content {
+    padding: 1rem 1.5rem;
+  }
+
+  .receipt-button,
+  .payment-button {
+    width: 100%;
+  }
+
+  .profile-content h2 {
+    font-size: 1.25rem;
+  }
+
+  .profile-form input,
+  .password-update input {
+    font-size: 0.85rem;
+  }
+
+  .profile-form button,
+  .password-update button {
+    font-size: 0.9rem;
+  }
+
+  .profile-sidebar li {
+    font-size: 0.85rem;
+    padding: 0.5rem 0.8rem;
+  }
+}

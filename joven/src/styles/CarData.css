@@ -1,0 +1,283 @@
+/* =============================
+   VEHICLES / CAR DATA FULL WIDTH
+   Author: JM x Jane Capstone
+   ============================= */
+
+/* ===== GLOBAL ===== */
+html,
+body {
+  background-color: #f9fafc;
+  color: #1a1a1a;
+  font-family: "Poppins", "Segoe UI", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== CONTAINER FULL WIDTH ===== */
+.vehicles-container {
+  width: 100%;
+  max-width: 100vw; /* ensure full viewport width */
+  padding: 2rem 2%;
+  box-sizing: border-box;
+  overflow-x: auto; /* allows horizontal scroll on small screens */
+}
+
+.vehicles-wrapper {
+  width: 100%;
+  max-width: 1200px; /* keeps wrapper readable on large screens */
+  margin: 0 auto; /* center */
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+/* ===== TITLES ===== */
+.vehicles-title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #222;
+  text-align: center;
+  margin-bottom: 2rem;
+  border-bottom: 3px solid #007bff;
+  display: inline-block;
+  padding-bottom: 0.3rem;
+}
+
+.view-fitments-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #007bff; /* Added color */
+  margin-bottom: 1rem;
+  margin-top: 2rem;
+}
+
+/* ===== SECTION HEADINGS ===== */
+h2 {
+  font-size: 1.4rem;
+  color: #333;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  margin-top: 2rem;
+}
+
+/* ===== FORM GRID ===== */
+.upload-form {
+  background: #f5f7fa;
+  border-radius: 12px;
+  padding: 1.5rem 2rem;
+  border: 1px solid #e5e8ee;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+/* Inputs and Selects */
+.upload-form input,
+.upload-form select {
+  padding: 10px 14px;
+  border: 1px solid #cfd8e3;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: 0.2s ease;
+  background-color: #fff;
+  width: 100%;
+}
+
+.upload-form input:focus,
+.upload-form select:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.15);
+}
+
+/* ===== FITMENT FIELDS ===== */
+.fitment-fields {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.2rem;
+  flex-wrap: wrap;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* ===== BUTTONS ===== */
+.form-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  margin-top: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.btn-primary,
+.btn-secondary,
+.btn-remove {
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  font-weight: 500;
+}
+
+.btn-primary {
+  background-color: #007bff;
+  color: #fff;
+}
+.btn-primary:hover {
+  background-color: #006ae0;
+}
+
+.btn-secondary {
+  background-color: #e3f2fd;
+  color: #007bff;
+}
+.btn-secondary:hover {
+  background-color: #d0e7fb;
+}
+
+.btn-remove {
+  background-color: #ffeaea;
+  color: #dc3545;
+}
+.btn-remove:hover {
+  background-color: #ffdddd;
+}
+
+/* ===== FITMENT PREVIEW ===== */
+.fitment-preview {
+  list-style: none;
+  margin-top: 1rem;
+  padding: 0;
+  width: 100%;
+  overflow-x: auto;
+}
+
+.fitment-item {
+  display: flex;
+  justify-content: space-between;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 10px 14px;
+  margin-top: 0.6rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.fitment-item span {
+  font-size: 0.95rem;
+  color: #333;
+  word-break: break-word;
+}
+
+/* ===== DROPDOWN SECTION ===== */
+.dropdown-section {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.2rem;
+  flex-wrap: wrap;
+}
+
+.dropdown-section select {
+  flex: 1;
+  padding: 10px 14px;
+  border: 1px solid #cfd8e3;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  background-color: #fff;
+}
+
+/* ===== TABLE ===== */
+.fitment-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 0 1px #e5e7eb;
+  background: #ffffff;
+  display: block;
+  overflow-x: auto;
+}
+
+.fitment-table th,
+.fitment-table td {
+  padding: 12px 14px;
+  font-size: 0.95rem;
+  color: #444;
+  min-width: 120px; /* ensures columns don't collapse */
+  box-sizing: border-box;
+}
+
+.fitment-table th {
+  background-color: #f1f3f5;
+  text-align: left;
+  font-weight: 600;
+  color: #333;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.fitment-table td {
+  border-bottom: 1px solid #f1f1f1;
+}
+
+.fitment-table tr:hover {
+  background-color: #f8f9fa;
+}
+
+/* ===== DIVIDER ===== */
+.divider {
+  border: 0;
+  height: 1px;
+  background-color: #e0e0e0;
+  margin: 2rem 0;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1024px) {
+  .vehicles-wrapper {
+    padding: 1.5rem;
+  }
+
+  .fitment-fields,
+  .form-buttons,
+  .dropdown-section {
+    flex-direction: column;
+  }
+
+  .form-buttons {
+    align-items: stretch;
+  }
+
+  .fitment-table th,
+  .fitment-table td {
+    font-size: 0.85rem;
+    padding: 8px;
+  }
+}
+
+@media (max-width: 768px) {
+  .vehicles-container {
+    padding: 1.5rem 1rem;
+  }
+
+  .vehicles-title {
+    font-size: 1.6rem;
+  }
+
+  .fitment-table th,
+  .fitment-table td {
+    font-size: 0.8rem;
+    padding: 6px;
+  }
+}
